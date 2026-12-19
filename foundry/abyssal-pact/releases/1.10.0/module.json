@@ -1,0 +1,58 @@
+{
+  "title": "Пакт Бездны — Card Hand Mini Toolbar",
+  "description": "Unofficial V14 adaptation of Card Hand Mini Toolbar by Pengrath with selectable Abyssal Pact and Falling Stars — Chult artwork. Target: Foundry 14.369.",
+  "version": "1.10.0",
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json",
+      "flags": {}
+    },
+    {
+      "lang": "fr",
+      "name": "Français",
+      "path": "lang/fr.json",
+      "flags": {}
+    },
+    {
+      "lang": "ja",
+      "name": "日本語",
+      "path": "lang/ja.json",
+      "flags": {}
+    },
+    {
+      "lang": "ru",
+      "name": "Русский",
+      "path": "lang/ru.json"
+    }
+  ],
+  "authors": [
+    {
+      "name": "Pengrath",
+      "email": "pengrath@gmail.com",
+      "discord": "pengrath#6083",
+      "url": "https://gitlab.com/pengrath",
+      "flags": {}
+    }
+  ],
+  "esmodules": [
+    "scripts/hand-mini-bar-module.js"
+  ],
+  "styles": [
+    "styles/hand-mini-bar.css",
+    "styles/abyssal.css",
+    "styles/chult.css"
+  ],
+  "socket": true,
+  "url": "https://github.com/heavenkeep-lao/lamordia-mirror/tree/main/foundry/abyssal-pact",
+  "id": "hand-mini-bar",
+  "compatibility": {
+    "minimum": "14",
+    "maximum": "14"
+  },
+  "manifest": "https://raw.githubusercontent.com/heavenkeep-lao/lamordia-mirror/main/foundry/abyssal-pact/module.json",
+  "download": "https://raw.githubusercontent.com/heavenkeep-lao/lamordia-mirror/main/foundry/abyssal-pact/releases/1.10.0/hand-mini-bar.zip",
+  "license": "LICENSE",
+  "readme": "README_V14_RU.md"
+}

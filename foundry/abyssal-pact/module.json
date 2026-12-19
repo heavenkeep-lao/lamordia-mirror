@@ -1,7 +1,7 @@
 {
   "title": "Пакт Бездны — Card Hand Mini Toolbar",
-  "description": "Unofficial V14 adaptation of Card Hand Mini Toolbar by Pengrath, with painted sea-devil and siren heraldry, underwater sanctuary artwork and personal appearance controls. Target: Foundry 14.369; new artwork is browser-tested, pending validation in Foundry.",
-  "version": "1.9.0",
+  "description": "Unofficial V14 adaptation of Card Hand Mini Toolbar by Pengrath with selectable Abyssal Pact and Falling Stars — Chult artwork. Target: Foundry 14.369.",
+  "version": "1.10.0",
   "languages": [
     {
       "lang": "en",
@@ -41,7 +41,8 @@
   ],
   "styles": [
     "styles/hand-mini-bar.css",
-    "styles/abyssal.css"
+    "styles/abyssal.css",
+    "styles/chult.css"
   ],
   "socket": true,
   "url": "https://github.com/heavenkeep-lao/lamordia-mirror/tree/main/foundry/abyssal-pact",
@@ -51,7 +52,7 @@
     "maximum": "14"
   },
   "manifest": "https://raw.githubusercontent.com/heavenkeep-lao/lamordia-mirror/main/foundry/abyssal-pact/module.json",
-  "download": "https://raw.githubusercontent.com/heavenkeep-lao/lamordia-mirror/main/foundry/abyssal-pact/releases/1.9.0/hand-mini-bar.zip",
+  "download": "https://raw.githubusercontent.com/heavenkeep-lao/lamordia-mirror/main/foundry/abyssal-pact/releases/1.10.0/hand-mini-bar.zip",
   "license": "LICENSE",
   "readme": "README_V14_RU.md"
 }
